@@ -41,3 +41,17 @@ dw 0xAA55
 The first line pads the code with zeros until it’s 510 bytes long. The second writes the two-byte signature a legacy BIOS looks for. Since x86 stores the low byte first, `0xAA55` lands on disk as `55 AA`.
 
 </details>
+
+---
+
+## Explore the stack
+
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white) ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Systems:** [MyOS](https://github.com/AdityaBU0907/MyOS) — a 512-byte boot sector built from scratch.
+
+**Local AI:** [KRIYA](https://github.com/AdityaBU0907/KRIYA) — turning spoken work history into structured data.
+
+**Web:** [macOS Portfolio](https://mac-os-aditya.vercel.app/) — try the browser-based terminal.
+
+Built with curiosity, one experiment at a time.
